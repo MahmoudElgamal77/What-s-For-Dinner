@@ -1,0 +1,620 @@
+/* =========================
+   Reset
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f6f8fb;
+    color:#222;
+    overflow-x:hidden;
+}
+
+/* =========================
+   Navbar
+========================= */
+
+nav{
+    background:#fff;
+    border-bottom:1px solid #ececec;
+}
+
+.logo-circle{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#ff8a00;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-size:24px;
+}
+
+.logo-text h3{
+    font-size:24px;
+}
+
+.logo-text small{
+    color:#888;
+}
+.right .icon-btn{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+.right .icon-btn:hover{
+    background:#ff8a00;
+    color:#fff;
+    transform:translateY(-3px);
+}
+.profile{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    object-fit:cover;
+    cursor:pointer;
+}
+/* =========================
+   Page
+========================= */
+.recipe-card{
+    display: flex !important;
+    flex-direction: row;
+    align-items: stretch;
+}
+.card-image{
+    width: 45%;
+    flex: 0 0 45%;
+}
+
+.card-content{
+    width: 55%;
+    flex: 0 0 55%;
+}
+
+.page{
+    padding:40px;
+}
+.recipe-card{
+    border:none;
+    border-radius:30px;
+    overflow:hidden;
+    display:flex;
+    background:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+/* =========================
+   Left Side
+========================= */
+.card-image{
+    width:42%;
+    position:relative;
+    overflow:hidden;
+}
+.card-image img{
+    width:100%;
+    height:760px;
+    object-fit:cover;
+    display:block;
+}
+/* Rating */
+.rating-badge{
+    position:absolute;
+    top:25px;
+    left:25px;
+    background:#fff;
+    border-radius:50px;
+    padding:12px 18px;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.star{
+    color:#ff9800;
+    font-size:18px;
+}
+.rating-value{
+    font-weight:bold;
+    font-size:18px;
+}
+.reviews-value{
+   color:#777;
+}
+/* Bottom Info */
+.stats-bar{
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    right:20px;
+    background:#fff;
+    border-radius:25px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.stat{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+}
+.stat-icon{
+    color:#ff8a00;
+    font-size:22px;
+}
+.stat-label{
+    color:#888;
+    font-size:14px;
+}
+.stat-value{
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* ========================
+   Right Sid
+========================= */
+.card-content{
+    width:58%;
+    padding:45px;
+    display:flex;
+    flex-direction:column;
+}
+.header-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+}
+.badges{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+.badges span{
+    background:#fff3d8;
+    color:#ff8a00;
+    padding:8px 15px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+.title{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+.subtitle{
+    color:#777;
+    line-height:1.8;
+    font-size:17px;
+}
+.header-actions{
+    display:flex;
+    gap:12px;
+}
+.header-actions .icon-btn{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    cursor:pointer;
+    transition:.3s;
+}
+.header-actions .icon-btn:hover{
+    background:#ff8a00;
+    color:#fff;
+}
+/* =========================
+   Warning
+========================= */
+.warning{
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+    background:#fff7e6;
+    border-left:5px solid #ff9800;
+    border-radius:15px;
+    padding:18px;
+    margin:30px 0;
+}
+.warning-icon{
+    color:#ff9800;
+    font-size:24px;
+}
+.warning-title{
+    font-weight:bold;
+    margin-bottom:5px;
+}
+.warning-text{
+    color:#666;
+}
+/* =========================
+   Tabs
+========================= */
+/*==========================
+        TABS
+===========================*/
+
+.tabs{
+    display:flex;
+    align-items:center;
+    border-bottom:1px solid #ececec;
+    margin:35px 0;
+}
+
+.tab{
+    flex:1;
+    background:none;
+    border:none;
+    padding:18px 15px;
+    font-size:18px;
+    font-weight:600;
+    color:#777;
+    cursor:pointer;
+    transition:.3s;
+    border-bottom:3px solid transparent;
+}
+
+.tab i{
+    margin-right:8px;
+}
+
+.tab:hover{
+    color:#ff8a00;
+}
+
+.tab.active{
+    color:#ff8a00;
+    border-bottom:3px solid #ff8a00;
+}
+
+/*==========================
+      TAB CONTENT
+===========================*/
+
+.tab-content{
+    max-height:420px;
+    overflow-y:auto;
+    padding-right:5px;
+}
+
+/*==========================
+      INGREDIENTS
+===========================*/
+
+.list-item{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:18px;
+    margin-bottom:18px;
+    background:#fff8ed;
+    border-radius:18px;
+}
+
+.list-number{
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#ff8a00;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    flex-shrink:0;
+}
+
+/*==========================
+      INSTRUCTIONS
+===========================*/
+
+.instruction{
+    background:#fff;
+    border:1px solid #eee;
+}
+
+.instruction .list-number{
+    width:55px;
+    height:55px;
+    border-radius:16px;
+    font-size:22px;
+}
+
+/*==========================
+      NUTRITION
+===========================*/
+
+.nutrition-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.nutrition-box{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.nutrition-key{
+    color:#888;
+    text-transform:capitalize;
+    margin-bottom:10px;
+}
+
+.nutrition-value{
+    font-size:32px;
+    font-weight:bold;
+    color:#222;
+}
+
+/*==========================
+        TIPS
+===========================*/
+
+.tip-item{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+    background:#fff8ed;
+    padding:20px;
+    border-radius:18px;
+    margin-bottom:18px;
+}
+
+.tip-check{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    background:#ff8a00;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+/* =========================
+   Scroll
+========================= */
+.tab-content{
+    height:300px;
+    overflow-y:auto;
+    padding-right:8px;
+}
+.tab-content::-webkit-scrollbar{
+    width:8px;
+}
+.tab-content::-webkit-scrollbar-track{
+    background:#f1f1f1;
+    border-radius:10px;
+}
+.tab-content::-webkit-scrollbar-thumb{
+    background:#ff8a00;
+    border-radius:10px;
+}
+.tab-content::-webkit-scrollbar-thumb:hover{
+    background:#e77700;
+}
+/* =========================
+   CTA Button
+========================= */
+.cta-btn{
+    margin-top:30px;
+    border:none;
+    background:#ff8a00;
+    color:#fff;
+    font-size:18px;
+    padding:16px;
+
+    border-radius:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+.cta-btn:hover{
+    background:#e77700;
+    transform:translateY(-2px);
+}
+/* =========================
+   Image Effects
+========================= */
+.card-image img{
+    transition:0.5s;
+}
+.card-image:hover img{
+    transform:scale(1.05);
+}
+/* =========================
+   Icon Effects
+========================= */
+.icon-btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    transition:.3s;
+}
+.icon-btn:hover{
+    transform:translateY(-3px);
+}
+.icon-btn i{
+    transition:.3s;
+}
+.icon-btn:hover i{
+    transform:rotate(15deg);
+}
+/* =========================
+   Rating Animation
+========================= */
+.rating-badge{
+    animation:fadeDown .8s ease;
+}
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* =========================
+   Stats Animation
+========================= */
+.stats-bar{
+    animation:fadeUp .8s ease;
+}
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* =========================
+   Card Animation
+========================= */
+.recipe-card{
+    animation:showCard .8s ease;
+}
+@keyframes showCard{
+    from{
+        opacity:0;
+        transform:scale(.95);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+/* =========================
+   Theme Button
+========================= */
+.fa-gear{
+    cursor:pointer;
+    transition:.4s;
+}
+.fa-gear:hover{
+    transform:rotate(180deg);
+    color:#ff8a00;
+}
+/* =========================
+   Navbar Icons
+========================= */
+nav i{
+    cursor:pointer;
+    transition:.3s;
+}
+nav i:hover{
+    color:#ff8a00;
+}
+/* ========================
+   Scrollbar
+========================= */
+html{
+    scroll-behavior:smooth;
+}
+body::-webkit-scrollbar{
+    width:10px;
+}
+body::-webkit-scrollbar-track{
+    background:#eee;
+}
+body::-webkit-scrollbar-thumb{
+    background:#ff8a00;
+    border-radius:20px;
+}
+/* ========================
+   Responsiv
+========================= */
+@media(max-width:1200px){
+    .title{
+        font-size:34px;
+    }
+}
+@media(max-width:992px){
+    .recipe-card{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+    max-width:1750px;
+    margin:auto;
+    border-radius:30px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+    .card-image{
+        width:100%
+    }
+    .card-image img{
+        height:450px;
+    }
+    .card-content{
+        width:100%;
+        padding:30px;
+    }
+    .header-row{
+        flex-direction:column;
+    }
+    .header-actions{
+        margin-top:20px;
+    }
+}
+@media(max-width:768px){
+    nav{
+        padding:15px;
+    }
+    .logo-text h3{
+        font-size:20px;
+    }
+    .title{
+        font-size:28px;
+    }
+    .tabs{
+        flex-direction:column;
+    }
+    .tab{
+        width:100%;
+    }
+    .stats-bar{
+        flex-direction:column;
+        gap:20px;
+    }
+}
+@media(max-width:576px){
+    .page{
+        padding:15px;
+    }
+    .card-image img{
+        height:300px;
+    }
+    .profile{
+        width:40px;
+        height:40px;
+    }
+
+}
