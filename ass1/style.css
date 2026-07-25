@@ -492,71 +492,301 @@ body::-webkit-scrollbar-thumb{
     border-radius:20px;
 }
  
-@media(max-width:1200px){
-    .title{
-        font-size:34px;
-    }
-}
-@media(max-width:992px){
-    .recipe-card{
-    display:flex;
-    flex-direction:row;
-    width:100%;
-    max-width:1750px;
-    margin:auto;
-    border-radius:30px;
-    overflow:hidden;
-    background:#fff;
-    box-shadow:0 15px 40px rgba(0,0,0,.08);
-}
-    .card-image{
-        width:100%
-    }
-    .card-image img{
-        height:450px;
-    }
-    .card-content{
-        width:100%;
+/* ===========================================
+            Responsive Design
+=========================================== */
+
+/* Large Screens */
+@media (max-width:1200px){
+
+    .page{
         padding:30px;
     }
-    .header-row{
-        flex-direction:column;
-    }
-    .header-actions{
-        margin-top:20px;
-    }
-}
-@media(max-width:768px){
-    nav{
-        padding:15px;
-    }
-    .logo-text h3{
-        font-size:20px;
-    }
+
     .title{
-        font-size:28px;
+        font-size:36px;
     }
-    .tabs{
+
+    .card-content{
+        padding:35px;
+    }
+
+}
+
+
+/* Tablets */
+@media (max-width:992px){
+
+    nav{
+        padding:20px !important;
+    }
+
+    .page{
+        padding:20px;
+    }
+
+    .recipe-card{
+        display:flex;
         flex-direction:column;
-    }
-    .tab{
         width:100%;
     }
+
+    .card-image,
+    .card-content{
+        width:100%;
+        flex:0 0 100%;
+    }
+
+    .card-image img{
+        width:100%;
+        height:420px;
+        object-fit:cover;
+    }
+
     .stats-bar{
+        left:15px;
+        right:15px;
+        bottom:15px;
+        padding:18px;
+    }
+
+    .header-row{
         flex-direction:column;
         gap:20px;
     }
+
+    .header-actions{
+        width:100%;
+        justify-content:flex-end;
+    }
+
+    .title{
+        font-size:34px;
+    }
+
+    .subtitle{
+        font-size:16px;
+    }
+
+    .tabs{
+        overflow-x:auto;
+        flex-wrap:nowrap;
+        scrollbar-width:none;
+    }
+
+    .tabs::-webkit-scrollbar{
+        display:none;
+    }
+
+    .tab{
+        flex:none;
+        min-width:170px;
+    }
+
+    .nutrition-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
 }
-@media(max-width:576px){
+
+
+/* Mobile */
+@media (max-width:768px){
+
+    nav{
+        padding:15px !important;
+    }
+
+    .logo-circle{
+        width:45px;
+        height:45px;
+    }
+
+    .logo-text h3{
+        font-size:20px;
+    }
+
+    .logo-text small{
+        font-size:13px;
+    }
+
+    .right{
+        gap:10px !important;
+    }
+
+    .right .icon-btn{
+        width:40px;
+        height:40px;
+    }
+
+    .profile{
+        width:42px;
+        height:42px;
+    }
+
     .page{
         padding:15px;
     }
-    .card-image img{
-        height:300px;
+
+    .card-content{
+        padding:25px;
     }
-    .profile{
-        width:40px;
-        height:40px;
+
+    .card-image img{
+        height:320px;
+    }
+
+    .rating-badge{
+        top:15px;
+        left:15px;
+        padding:10px 15px;
+    }
+
+    .stats-bar{
+        position:relative;
+        margin:20px;
+        left:0;
+        right:0;
+        bottom:0;
+        display:grid;
+        grid-template-columns:repeat(3,1fr);
+        gap:15px;
+    }
+
+    .title{
+        font-size:28px;
+    }
+
+    .subtitle{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .warning{
+        flex-direction:column;
+    }
+
+    .tabs{
+        gap:10px;
+    }
+
+    .tab{
+        min-width:160px;
+        font-size:16px;
+    }
+
+    .tab-content{
+        max-height:none;
+        overflow:visible;
+    }
+
+    .nutrition-grid{
+        grid-template-columns:1fr;
+    }
+
+    .nutrition-box{
+        padding:20px;
+    }
+
+    .cta-btn{
+        width:100%;
+        font-size:17px;
+    }
+
+}
+
+
+/* Small Phones */
+@media (max-width:576px){
+
+    nav{
+        padding:12px !important;
+    }
+
+    .page{
+        padding:10px;
+    }
+
+    .recipe-card{
+        border-radius:18px;
+    }
+
+    .card-image img{
+        height:250px;
+    }
+
+    .title{
+        font-size:24px;
+    }
+
+    .subtitle{
+        font-size:14px;
+    }
+
+    .badges{
+        gap:8px;
+    }
+
+    .badges span{
+        font-size:12px;
+        padding:6px 12px;
+    }
+
+    .header-actions{
+        justify-content:center;
+    }
+
+    .stats-bar{
+        grid-template-columns:1fr;
+    }
+
+    .tab{
+        min-width:145px;
+        font-size:15px;
+        padding:14px;
+    }
+
+    .list-item,
+    .tip-item{
+        padding:15px;
+    }
+
+    .instruction .list-number{
+        width:45px;
+        height:45px;
+        font-size:18px;
+    }
+
+    .nutrition-value{
+        font-size:28px;
+    }
+
+}
+
+
+/* Very Small Phones */
+@media (max-width:400px){
+
+    .title{
+        font-size:22px;
+    }
+
+    .card-content{
+        padding:18px;
+    }
+
+    .logo-text{
+        display:none;
+    }
+
+    .tab{
+        min-width:130px;
+        font-size:14px;
+    }
+
+    .cta-btn{
+        padding:14px;
+        font-size:15px;
     }
 
 }
