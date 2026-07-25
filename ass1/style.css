@@ -1,6 +1,4 @@
-/* =========================
-   Reset
-========================= */
+
 
 *{
     margin:0;
@@ -14,10 +12,6 @@ body{
     color:#222;
     overflow-x:hidden;
 }
-
-/* =========================
-   Navbar
-========================= */
 
 nav{
     background:#fff;
@@ -64,9 +58,7 @@ nav{
     object-fit:cover;
     cursor:pointer;
 }
-/* =========================
-   Page
-========================= */
+
 .recipe-card{
     display: flex !important;
     flex-direction: row;
@@ -93,9 +85,7 @@ nav{
     background:#fff;
     box-shadow:0 15px 40px rgba(0,0,0,.08);
 }
-/* =========================
-   Left Side
-========================= */
+
 .card-image{
     width:42%;
     position:relative;
@@ -131,7 +121,6 @@ nav{
 .reviews-value{
    color:#777;
 }
-/* Bottom Info */
 .stats-bar{
     position:absolute;
     bottom:20px;
@@ -164,9 +153,6 @@ nav{
     font-size:18px;
 }
 
-/* ========================
-   Right Sid
-========================= */
 .card-content{
     width:58%;
     padding:45px;
@@ -221,9 +207,7 @@ nav{
     background:#ff8a00;
     color:#fff;
 }
-/* =========================
-   Warning
-========================= */
+ 
 .warning{
     display:flex;
     align-items:flex-start;
@@ -245,13 +229,7 @@ nav{
 .warning-text{
     color:#666;
 }
-/* =========================
-   Tabs
-========================= */
-/*==========================
-        TABS
-===========================*/
-
+ 
 .tabs{
     display:flex;
     align-items:center;
@@ -285,20 +263,14 @@ nav{
     border-bottom:3px solid #ff8a00;
 }
 
-/*==========================
-      TAB CONTENT
-===========================*/
-
+ 
 .tab-content{
     max-height:420px;
     overflow-y:auto;
     padding-right:5px;
 }
 
-/*==========================
-      INGREDIENTS
-===========================*/
-
+ 
 .list-item{
     display:flex;
     align-items:center;
@@ -322,10 +294,7 @@ nav{
     flex-shrink:0;
 }
 
-/*==========================
-      INSTRUCTIONS
-===========================*/
-
+ 
 .instruction{
     background:#fff;
     border:1px solid #eee;
@@ -338,9 +307,7 @@ nav{
     font-size:22px;
 }
 
-/*==========================
-      NUTRITION
-===========================*/
+ 
 
 .nutrition-grid{
     display:grid;
@@ -368,10 +335,7 @@ nav{
     color:#222;
 }
 
-/*==========================
-        TIPS
-===========================*/
-
+ 
 .tip-item{
     display:flex;
     gap:18px;
@@ -393,9 +357,7 @@ nav{
     align-items:center;
     font-weight:bold;
 }
-/* =========================
-   Scroll
-========================= */
+ 
 .tab-content{
     height:300px;
     overflow-y:auto;
@@ -415,9 +377,7 @@ nav{
 .tab-content::-webkit-scrollbar-thumb:hover{
     background:#e77700;
 }
-/* =========================
-   CTA Button
-========================= */
+ 
 .cta-btn{
     margin-top:30px;
     border:none;
@@ -434,18 +394,14 @@ nav{
     background:#e77700;
     transform:translateY(-2px);
 }
-/* =========================
-   Image Effects
-========================= */
+ 
 .card-image img{
     transition:0.5s;
 }
 .card-image:hover img{
     transform:scale(1.05);
 }
-/* =========================
-   Icon Effects
-========================= */
+ 
 .icon-btn{
     display:flex;
     justify-content:center;
@@ -462,9 +418,7 @@ nav{
 .icon-btn:hover i{
     transform:rotate(15deg);
 }
-/* =========================
-   Rating Animation
-========================= */
+ 
 .rating-badge{
     animation:fadeDown .8s ease;
 }
@@ -478,9 +432,7 @@ nav{
         transform:translateY(0);
     }
 }
-/* =========================
-   Stats Animation
-========================= */
+ 
 .stats-bar{
     animation:fadeUp .8s ease;
 }
@@ -494,9 +446,7 @@ nav{
         transform:translateY(0);
     }
 }
-/* =========================
-   Card Animation
-========================= */
+ 
 .recipe-card{
     animation:showCard .8s ease;
 }
@@ -510,9 +460,7 @@ nav{
         transform:scale(1);
     }
 }
-/* =========================
-   Theme Button
-========================= */
+ 
 .fa-gear{
     cursor:pointer;
     transition:.4s;
@@ -521,9 +469,7 @@ nav{
     transform:rotate(180deg);
     color:#ff8a00;
 }
-/* =========================
-   Navbar Icons
-========================= */
+ 
 nav i{
     cursor:pointer;
     transition:.3s;
@@ -531,9 +477,7 @@ nav i{
 nav i:hover{
     color:#ff8a00;
 }
-/* ========================
-   Scrollbar
-========================= */
+ 
 html{
     scroll-behavior:smooth;
 }
@@ -547,9 +491,7 @@ body::-webkit-scrollbar-thumb{
     background:#ff8a00;
     border-radius:20px;
 }
-/* ========================
-   Responsiv
-========================= */
+ 
 @media(max-width:1200px){
     .title{
         font-size:34px;
